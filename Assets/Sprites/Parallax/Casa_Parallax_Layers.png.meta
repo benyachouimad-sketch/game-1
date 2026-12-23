@@ -1,0 +1,266 @@
+fileFormatVersion: 2
+guid: b85fee52612dc6c48969e948e9ed9391
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7370806816978646893
+    second: Casa_Parallax_Layers_0
+  - first:
+      213: -8944514050098871398
+    second: Casa_Parallax_Layers_1
+  - first:
+      213: -3656922209839771349
+    second: Casa_Parallax_Layers_2
+  - first:
+      213: 2944139734307180335
+    second: Casa_Parallax_Layers_3
+  - first:
+      213: -7702166346233845295
+    second: Casa_Parallax_Layers_4
+  - first:
+      213: -6091945176720894860
+    second: Casa_Parallax_Layers_5
+  - first:
+      213: 1156920845371102439
+    second: Casa_Parallax_Layers_6
+  - first:
+      213: -7231652624531139030
+    second: Casa_Parallax_Layers_7
+  - first:
+      213: 8759878440179452703
+    second: Casa_Parallax_Layers_8
+  - first:
+      213: 7349036097955134070
+    second: Casa_Parallax_Layers_9
+  - first:
+      213: -8335520483917754172
+    second: Casa_Parallax_Layers_10
+  - first:
+      213: 7017034142101649370
+    second: Casa_Parallax_Layers_11
+  - first:
+      213: 2366908017536384220
+    second: Casa_Parallax_Layers_12
+  - first:
+      213: -4390343998131193858
+    second: Casa_Parallax_Layers_13
+  - first:
+      213: 8986354857386781729
+    second: Casa_Parallax_Layers_14
+  - first:
+      213: -2178359474839113024
+    second: Casa_Parallax_Layers_15
+  - first:
+      213: 142460724808807243
+    second: Casa_Parallax_Layers_16
+  - first:
+      213: -3896863142022660111
+    second: Casa_Parallax_Layers_17
+  - first:
+      213: 4197539790507053615
+    second: Casa_Parallax_Layers_18
+  - first:
+      213: 473245288329900942
+    second: Casa_Parallax_Layers_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Parallax_Sea
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 510
+        width: 1296
+        height: 226
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28fbe6fd59c636458bb86b966b8d391
+      internalID: 1272128155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parallax_City
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 265
+        width: 1296
+        height: 225
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a819a51f9d0ea444ab66132ca7b771a
+      internalID: -252411594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Parallax_Street
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 18
+        width: 1296
+        height: 226
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092f67a86f8845a43b6d5b69cb286c7c
+      internalID: -1384434864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 86cfc81bc4f5b3b41bbb4f222decdb2e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Casa_Parallax_Layers_0: -7370806816978646893
+      Casa_Parallax_Layers_1: -8944514050098871398
+      Casa_Parallax_Layers_10: -8335520483917754172
+      Casa_Parallax_Layers_11: 7017034142101649370
+      Casa_Parallax_Layers_12: 2366908017536384220
+      Casa_Parallax_Layers_13: -4390343998131193858
+      Casa_Parallax_Layers_14: 8986354857386781729
+      Casa_Parallax_Layers_15: -2178359474839113024
+      Casa_Parallax_Layers_16: 142460724808807243
+      Casa_Parallax_Layers_17: -3896863142022660111
+      Casa_Parallax_Layers_18: 4197539790507053615
+      Casa_Parallax_Layers_19: 473245288329900942
+      Casa_Parallax_Layers_2: -3656922209839771349
+      Casa_Parallax_Layers_3: 2944139734307180335
+      Casa_Parallax_Layers_4: -7702166346233845295
+      Casa_Parallax_Layers_5: -6091945176720894860
+      Casa_Parallax_Layers_6: 1156920845371102439
+      Casa_Parallax_Layers_7: -7231652624531139030
+      Casa_Parallax_Layers_8: 8759878440179452703
+      Casa_Parallax_Layers_9: 7349036097955134070
+      Parallax_City: -252411594
+      Parallax_Sea: 1272128155
+      Parallax_Street: -1384434864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
